@@ -61,6 +61,13 @@ The sensor consists out of two PCB's a transceiver PCB that holds the transmit a
 <img src="./docs/images/Reflector_Transceiver_pcb_overlay.png" alt="Reflector_Transceiver_pcb_overlay" width="500"/>  
 *Transceiver and Reflector electrodes drawn on top of each other (to better see alignment)*  
 
+## Further reading
+The following working-principle references were collected in [issue #1](https://github.com/littleboot/ACRE/issues/1), the thread where the reverse-engineering of the caliper transmit signal is also discussed:
+
+- Video by Dan Gelbart about capacitive/inductive encoders and tellurometers, shared by @littleboot in the issue as "pure gold": https://www.youtube.com/watch?v=W6q_JRZCaZM
+- How a digital scale works (yadro.de, archived copy), shared by @Glentronics: https://web.archive.org/web/20130615164813/http://www.yadro.de/digital-scale/working.html
+- Teardown of a digital vernier caliper (mjt.me.uk), shared by @Glentronics: https://www.mjt.me.uk/posts/digital-vernier-teardown/
+
 ## Electronics design
 Generating eight 45 degrees apart phase shifted pure analog sine waves it quite difficult so instead the sine is modulated on a PWM signal which makes it easy and cheap to implement.
  
